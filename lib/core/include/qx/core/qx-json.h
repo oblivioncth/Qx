@@ -465,7 +465,7 @@ struct Converter<T>
             ([&]{
                 // Meta
                 static constexpr auto mName = std::remove_reference<decltype(memberMeta)>::type::M_NAME;
-                constexpr QLatin1StringView mKey(mName);
+                static constexpr QLatin1StringView mKey(mName);
                 using mType = typename std::remove_reference<decltype(memberMeta)>::type::M_TYPE;
                 auto& mRef = value.*(memberMeta.mPtr);
 
@@ -514,7 +514,7 @@ struct Converter<T>
             ([&]{
                 // Meta
                 static constexpr auto mName = std::remove_reference<decltype(memberMeta)>::type::M_NAME;
-                constexpr QLatin1StringView mKey(mName);
+                static constexpr QLatin1StringView mKey(mName);
                 using mType = typename std::remove_reference<decltype(memberMeta)>::type::M_TYPE;
                 auto& mRef = value.*(memberMeta.mPtr);
 
